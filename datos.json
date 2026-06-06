@@ -1,0 +1,30 @@
+{
+  "avisos": [
+    {
+      "titulo": "Bienvenido",
+      "mensaje": "Actualice este contenido en datos.json"
+    }
+  ],
+  "categorias": [
+    {
+      "nombre": "Emergencias",
+      "items": [
+        {
+          "nombre": "Conserjería",
+          "descripcion": "24 horas",
+          "telefono": "56911111111"
+        }
+      ]
+    },
+    {
+      "nombre": "Gas",
+      "items": [
+        {
+          "nombre": "Proveedor de gas",
+          "descripcion": "Pedidos",
+          "telefono": "56922222222"
+        }
+      ]
+    }
+  ]
+}
